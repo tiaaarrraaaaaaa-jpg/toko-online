@@ -1,0 +1,72 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#f7f9fc;color:#222;line-height:1.6}
+h2{font-size:30px;text-align:center;color:#1b3a6b}
+.subjudul{text-align:center;color:#666;margin:6px 0 28px}
+section{padding:60px 8%}
+.btn{display:inline-block;background:#ff7a00;color:#fff;padding:11px 22px;border:none;border-radius:8px;text-decoration:none;font-weight:bold;cursor:pointer;transition:.2s}
+.btn:hover{background:#e56d00}
+
+/* navbar */
+header{position:sticky;top:0;z-index:10;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 8%;flex-wrap:wrap}
+.navbar h2{font-size:24px;color:#1b3a6b}.navbar h2 span{color:#ff7a00}
+.navbar ul{display:flex;gap:22px;list-style:none}
+.navbar a{text-decoration:none;color:#333}.navbar a.btn{color:#fff}
+
+/* hero */
+.hero{display:flex;align-items:center;gap:40px;background:linear-gradient(135deg,#e8f1ff,#fff)}
+.hero-text,.hero-image{flex:1}
+.hero-text h1{font-size:40px;color:#1b3a6b;margin-bottom:16px}
+.hero-text p{margin-bottom:22px;color:#555}
+.hero-image img{width:100%;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.15)}
+
+/* kategori */
+.kategori{padding-bottom:10px}
+.kategori-container{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.kat{padding:9px 20px;border:2px solid #1b3a6b;background:#fff;color:#1b3a6b;border-radius:30px;cursor:pointer;font-weight:bold}
+.kat.active,.kat:hover{background:#1b3a6b;color:#fff}
+
+/* produk */
+.produk-container{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:24px}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08);padding-bottom:18px;text-align:center}
+.card img{width:100%;height:180px;object-fit:cover}
+.card h3{margin:14px 12px 4px;font-size:17px;color:#1b3a6b}
+.harga{color:#ff7a00;font-weight:bold;margin-bottom:12px}
+
+/* keranjang */
+.keranjang{background:#eef3fb}
+.keranjang-box{max-width:650px;margin:0 auto;background:#fff;padding:26px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.keranjang-box ul{list-style:none}
+.keranjang-box li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eee}
+.keranjang-box li.kosong{justify-content:center;color:#888}
+.qty button{width:26px;height:26px;border:none;border-radius:50%;background:#1b3a6b;color:#fff;cursor:pointer;margin:0 6px}
+.total{text-align:right;margin:16px 0;font-size:18px}
+form{display:flex;flex-direction:column;gap:12px}
+input,textarea{padding:12px;border:1px solid #ccc;border-radius:8px;font-size:15px}
+
+/* cara order */
+.program-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.program-card{background:#fff;padding:26px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.08);text-align:center}
+.program-card h3{color:#ff7a00;margin-bottom:8px}
+
+/* lokasi */
+.lokasi{background:#fff}
+.lokasi-container{display:flex;gap:30px;flex-wrap:wrap}
+.lokasi-info{flex:1;min-width:260px}
+.lokasi-info h3{color:#1b3a6b;margin-top:14px}
+.lokasi-info .btn{margin-top:20px}
+.lokasi-peta{flex:2;min-width:300px}
+.lokasi-peta iframe{width:100%;height:380px;border:0;border-radius:14px}
+
+/* footer */
+footer{background:#1b3a6b;color:#fff;padding:40px 8% 18px}
+.footer-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+footer h3{color:#ffb366;margin-bottom:8px}
+.copyright{text-align:center;margin-top:28px;font-size:14px;opacity:.8}
+
+@media(max-width:768px){
+  .hero{flex-direction:column}
+  .hero-text h1{font-size:30px}
+  .navbar ul{display:none}
+}
