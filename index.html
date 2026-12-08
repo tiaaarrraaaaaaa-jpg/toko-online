@@ -1,185 +1,262 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EduSmart Store - Toko Online Perlengkapan Belajar</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSmart - Website Pendidikan</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <!-- NAVBAR -->
 <header>
-  <nav class="navbar">
-    <h2>Edu<span>Smart</span> Store</h2>
-    <ul>
-      <li><a href="#beranda">Beranda</a></li>
-      <li><a href="#kategori">Kategori</a></li>
-      <li><a href="#produk">Produk</a></li>
-      <li><a href="#cara-order">Cara Order</a></li>
-      <li><a href="#lokasi">Lokasi</a></li>
-    </ul>
-    <a href="#keranjang" class="btn cart-btn">🛒 Keranjang (<span id="jumlahKeranjang">0</span>)</a>
-  </nav>
+    <nav class="navbar">
+        <h2>Gaya<span>Ku</span></h2>
+
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#produk">Produk</a></li>
+            <li><a href="#promo">Promo</a></li>
+            <li><a href="#pemesanan">Pemesanan</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+        </ul>
+
+        <a href="#pemesanan" class="btn">Daftar Sekarang</a>
+    </nav>
 </header>
 
 <!-- BERANDA -->
 <section class="hero" id="beranda">
-  <div class="hero-text">
-    <h1>Perlengkapan Belajar Lengkap, Harga Bersahabat!</h1>
-    <p>Belanja buku, alat tulis, tas, dan perlengkapan sekolah dari rumah.
-       Pesan online, kirim ke seluruh Indonesia atau ambil langsung di toko kami di Mojokerto.</p>
-    <a href="#produk" class="btn">Belanja Sekarang</a>
-  </div>
-  <div class="hero-image">
-    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=80" alt="Perlengkapan belajar">
-  </div>
+    <div class="hero-text">
+        <h1>Tampil percaya Diri dengan Gaya Terbaikmu!</h1>
+
+        <p>
+            Selamat datang di GayaKu, tempat untuk
+            mendapatkan tas, sepatu, baju, celana,
+            dress, aksesori terbaru, dan inspirasi
+            gaya untuk menunjang penampilan
+        </p>
+
+        <a href="#pelajaran" class="btn">Mulai Belanja</a>
+    </div>
+
+    <div class="hero-image">
+        <img src="d:\foto\belajar.jpg"
+        alt="Koleksi fashion Gayaku">
+    </div>
 </section>
 
-<!-- KATEGORI -->
-<section class="kategori" id="kategori">
-  <h2>Kategori Produk</h2>
-  <p class="subjudul">Pilih kategori sesuai kebutuhanmu</p>
-  <div class="kategori-container">
-    <button class="kat active" data-kat="semua">Semua</button>
-    <button class="kat" data-kat="buku">📚 Buku</button>
-    <button class="kat" data-kat="alat">✏️ Alat Tulis</button>
-    <button class="kat" data-kat="tas">🎒 Tas</button>
-    <button class="kat" data-kat="elektronik">💻 Elektronik</button>
-  </div>
-</section>
-
-<!-- PRODUK -->
+<!-- PILIHAN PRODUK -->
 <section class="produk" id="produk">
-  <h2>Produk Kami</h2>
-  <p class="subjudul">Produk pilihan terlaris minggu ini</p>
-  <div class="produk-container" id="daftarProduk"></div>
-</section>
+    <h2>Pilihan Produk</h2>
+    <p class="subjudul">
+        Temukan barang yang sesuai dengan kebutuhanmu
+    </p>
 
-<!-- KERANJANG -->
-<section class="keranjang" id="keranjang">
-  <h2>Keranjang Belanja</h2>
-  <div class="keranjang-box">
-    <ul id="isiKeranjang"><li class="kosong">Keranjang masih kosong</li></ul>
-    <p class="total">Total: <strong id="totalHarga">Rp 0</strong></p>
+    <div class="produk-container">
 
-    <form id="formPesan">
-      <input type="text" id="nama" placeholder="Nama Lengkap" required>
-      <input type="tel" id="telepon" placeholder="Nomor WhatsApp" required>
-      <textarea id="alamat" placeholder="Alamat pengiriman (atau tulis: ambil di toko)" rows="3" required></textarea>
-      <button type="submit" class="btn">PESAN VIA WHATSAPP</button>
-    </form>
-  </div>
-</section>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80"
+            alt="Tas Minimalis">
+            <h3>Tas Minimalis</h3>
+            <p>
+                Tempat membawa buku, dompet, dan
+                barang sehari-hari dengan rapi.
+            </p>
+            <a href="#promo" class="card-link">Checkout →</a>
+        </div>
 
-<!-- CARA ORDER -->
-<section class="program" id="cara-order">
-  <h2>Cara Order</h2>
-  <p class="subjudul">Belanja mudah dalam 3 langkah</p>
-  <div class="program-container">
-    <div class="program-card"><h3>1. Pilih Produk</h3><p>Pilih produk lalu klik tombol “Tambah ke Keranjang”.</p></div>
-    <div class="program-card"><h3>2. Isi Data</h3><p>Lengkapi nama, nomor WhatsApp, dan alamat pengiriman.</p></div>
-    <div class="program-card"><h3>3. Konfirmasi</h3><p>Pesanan dikirim ke WhatsApp admin untuk pembayaran dan pengiriman.</p></div>
-  </div>
-</section>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80"
+            alt="Sepatu">
+            <h3>Sepatu</h3>
+            <p>
+                Alas kaki yang nyaman untuk sekolah,
+                kerja, dan bepergian.
+            </p>
+            <a href="#promo" class="card-link">Checkout →</a>
+        </div>
 
-<!-- LOKASI -->
-<section class="lokasi" id="lokasi">
-  <h2>Lokasi Toko</h2>
-  <p class="subjudul">Kunjungi toko kami langsung di Mojokerto</p>
-  <div class="lokasi-container">
-    <div class="lokasi-info">
-      <h3>📍 Alamat</h3>
-      <p>EduSmart Store<br>Jl. (isi alamat lengkap), Mojokerto, Jawa Timur</p>
-      <h3>🕗 Jam Buka</h3>
-      <p>Senin - Sabtu, 08.00 - 17.00 WIB</p>
-      <h3>📞 Kontak</h3>
-      <p>WA: 08xxxxxxxxxx<br>Email: edusmart@example.com</p>
-      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mojokerto">Buka di Google Maps</a>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+            alt="Baju">
+            <h3>Baju</h3>
+            <p>
+                Kaos, kemeja, dan blouse dengan bahan
+                adem untuk dipakai harian.
+            </p>
+            <a href="#promo" class="card-link">Checkout →</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=80"
+            alt="celana">
+            <h3>celana</h3>
+            <p>
+                Jeans, chino, dan jogger dengan
+                potongan yang nyaman dipakai.
+            </p>
+            <a href="#promo" class="card-link">Checkout →</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80"
+            alt="Dress">
+            <h3>Dress</h3>
+            <p>
+                Pakaian terusan yang praktis untuk acara
+                sntai maupun pesta.
+            </p>
+            <a href="#promo" class="card-link">Checkout →</a>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=800&q=80"
+            alt="Jam Tangan">
+            <h3>Jam Tangan</h3>
+            <p>
+                Aksesoris simpel yang cocok dipadukan
+                dengan semua gaya.
+            </p>
+            <a href="#promo" class="card-link">checkout →</a>
+        </div>
+
     </div>
-    <div class="lokasi-peta">
-      <iframe title="Peta lokasi EduSmart Store" loading="lazy"
-        src="https://www.google.com/maps?q=Mojokerto&output=embed"></iframe>
+</section>
+
+<!-- PROMO -->
+<section class="promo" id="promo">
+    <h2>Promo Sepesial</h2>
+    <p class="subjudul">
+        Belanja lebih hemat dengan penawaran terbaik.
+    </p>
+
+    <div class="promo-container">
+        <div class="promo-card">
+            <h3>Diskon Spesial</h3>
+            <p>
+                Potongan harga hingga 50% untuk
+                produk pilhan setiap minggu.
+            </p>
+        </div>
+
+        <div class="promo-card">
+            <h3>Flash Sale</h3>
+            <p>
+                Harga super murah dalam waktu
+                terbatas, jangan sampai kehabisan.
+            </p>
+        </div>
+
+        <div class="promo-card">
+            <h3>Voucher Belanja</h3>
+            <p>
+                Dapatkan voucher gratis ongkir
+                dan potongan untuk pembeli pertama.
+            </p>
+        </div>
     </div>
-  </div>
+</section>
+
+<!-- PESANAN -->
+<section class="pemesanan" id="pemesanan">
+    <h2>Pesan Sekarang</h2>
+    <p>
+        Isi formulir berikut untuk memesan produk
+        atau menghubungi admin toko.
+    </p>
+
+    <div class="form-container">
+        <form id="formPemesanan">
+            <input type="text" id="nama"
+            placeholder="Nama Lengkap" required>
+
+            <input type="tel" id="telepon"
+            placeholder="Nomor WhatsApp" required>
+
+            <input type="email" id="email"
+            placeholder="Alamat Email">
+
+            <select id="programPilihan" required>
+                <option value="">Pilih Prduk</option>
+                <option>Tas</option>
+                <option>Sepatu</option>
+                <option>Baju</option>
+                <option>Celana</option>
+                <option>Dress</option>
+                <option>Jam Tangan</option>
+            </select>
+
+            <textarea id="pesan"
+            placeholder="Alamat pengiriman, ukuran, dan catatan pesanan"
+            rows="4"></textarea>
+
+            <button type="submit" class="btn">
+                KIRIM PESANAN
+            </button>
+        </form>
+
+        <div class="form-image">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=85"
+            alt="Koleksi produk GayaKu">
+        </div>
+    </div>
+</section>
+
+<!-- KOMENTAR -->
+<section class="komentar">
+    <h2>Apa Kata Pembeli Kami</h2>
+
+    <div class="komentar-container">
+        <div class="review">
+            <p>
+                "Barangnya sesuai foto dan
+                pengirimannya cepat sekali."
+            </p>
+            <h3>Pembeli 1</h3>
+            <small>Pembeli Tas</small>
+        </div>
+
+        <div class="review">
+            <p>
+                "Website ini memiliki tampilan yang
+                menarik dan mudah digunakan."
+            </p>
+            <h3>Pembeli 2</h3>
+            <small>Pembeli sepatu</small>
+        </div>
+    </div>
 </section>
 
 <!-- FOOTER -->
 <footer id="kontak">
-  <div class="footer-container">
-    <div>
-      <h3>Hubungi Kami</h3>
-      <p>Lokasi: Mojokerto</p>
-      <p>WA: 08xxxxxxxxxx</p>
-      <p>Email: edusmart@example.com</p>
+    <div class="footer-container">
+        <div>
+            <h3>hubungi kami</h3>
+            <p>Lokasi: Mojokerto</p>
+            <p>WA: 08xxxxxxxxxx</p>
+            <p>Email: gayaku@example.com</p>
+        </div>
+
+        <div>
+            <h3>GayaKu</h3>
+            <p>Tampil Percaya Diri Setiap Hari</p>
+            <p>Fashion untuk Semua Gaya</p>
+        </div>
+
+        <div>
+            <h3>Jam Layanan</h3>
+            <p>Senin - Sabtu</p>
+            <p>08.00 - 17.00 WIB</p>
+        </div>
     </div>
-    <div>
-      <h3>EduSmart Store</h3>
-      <p>Belanja Hari Ini, Belajar Lebih Semangat</p>
-      <p>Perlengkapan Belajar untuk Semua</p>
-    </div>
-    <div>
-      <h3>Jam Operasional</h3>
-      <p>Senin - Sabtu</p>
-      <p>08.00 - 17.00 WIB</p>
-    </div>
-  </div>
-  <p class="copyright">© 2026 All Rights Reserved By EduSmart Store</p>
+
+    <p class="copyright">
+        © 2026 All Rights Reserved By EduSmart
+    </p>
 </footer>
 
-<script>
-const NOMOR_WA = "628xxxxxxxxxx"; // ganti dengan nomor WhatsApp toko (format 62...)
-
-const produk = [
-  {id:1, nama:"Buku Tulis 38 Lembar (isi 10)", harga:35000, kat:"buku", img:"photo-1531346878377-a5be20888e57"},
-  {id:2, nama:"Novel Pelajar", harga:65000, kat:"buku", img:"photo-1512820790803-83ca734da794"},
-  {id:3, nama:"Set Pulpen & Pensil", harga:25000, kat:"alat", img:"photo-1583485088034-697b5bc54ccd"},
-  {id:4, nama:"Penggaris & Jangka Set", harga:20000, kat:"alat", img:"photo-1456735190827-d1262f71b8a3"},
-  {id:5, nama:"Tas Ransel Sekolah", harga:150000, kat:"tas", img:"photo-1553062407-98eeb64c6a62"},
-  {id:6, nama:"Kalkulator Ilmiah", harga:120000, kat:"elektronik", img:"photo-1564466809058-bf4114d55352"}
-];
-let keranjang = {};
-const rp = n => "Rp " + n.toLocaleString("id-ID");
-
-function tampilProduk(kat="semua"){
-  const el = document.getElementById("daftarProduk");
-  el.innerHTML = produk.filter(p => kat==="semua" || p.kat===kat).map(p => `
-    <div class="card">
-      <img src="https://images.unsplash.com/${p.img}?auto=format&fit=crop&w=600&q=80" alt="${p.nama}">
-      <h3>${p.nama}</h3>
-      <p class="harga">${rp(p.harga)}</p>
-      <button class="btn" onclick="tambah(${p.id})">Tambah ke Keranjang</button>
-    </div>`).join("");
-}
-function tambah(id){ keranjang[id] = (keranjang[id]||0)+1; render(); }
-function ubah(id,d){ keranjang[id]+=d; if(keranjang[id]<=0) delete keranjang[id]; render(); }
-function render(){
-  const ids = Object.keys(keranjang);
-  let total=0, jumlah=0;
-  document.getElementById("isiKeranjang").innerHTML = ids.length ? ids.map(id=>{
-    const p = produk.find(x=>x.id==id), q = keranjang[id];
-    total += p.harga*q; jumlah += q;
-    return `<li><span>${p.nama}</span>
-      <span class="qty"><button onclick="ubah(${id},-1)">−</button>${q}<button onclick="ubah(${id},1)">+</button></span>
-      <span>${rp(p.harga*q)}</span></li>`;
-  }).join("") : '<li class="kosong">Keranjang masih kosong</li>';
-  document.getElementById("totalHarga").textContent = rp(total);
-  document.getElementById("jumlahKeranjang").textContent = jumlah;
-}
-document.querySelectorAll(".kat").forEach(b => b.addEventListener("click", () => {
-  document.querySelectorAll(".kat").forEach(x=>x.classList.remove("active"));
-  b.classList.add("active"); tampilProduk(b.dataset.kat);
-}));
-document.getElementById("formPesan").addEventListener("submit", e => {
-  e.preventDefault();
-  const ids = Object.keys(keranjang);
-  if(!ids.length){ alert("Keranjang masih kosong."); return; }
-  let total=0;
-  const daftar = ids.map(id=>{ const p=produk.find(x=>x.id==id), q=keranjang[id]; total+=p.harga*q; return `- ${p.nama} x${q} = ${rp(p.harga*q)}`; }).join("\n");
-  const pesan = `Halo EduSmart Store, saya ingin memesan:\n${daftar}\nTotal: ${rp(total)}\n\nNama: ${nama.value}\nWA: ${telepon.value}\nAlamat: ${alamat.value}`;
-  window.open(`https://wa.me/${NOMOR_WA}?text=${encodeURIComponent(pesan)}`, "_blank");
-});
-tampilProduk(); render();
-</script>
+<!-- WHATSAPP -->
+ 
 </body>
 </html>
